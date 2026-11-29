@@ -115,6 +115,7 @@ brew "markdown-toc"                             # Generate table of contents for
 brew "mysql-client"                             # MySQL command-line client
 brew "neovim"                                   # Hyperextensible Vim-based text editor
 brew "nvm"                                      # Node.js version management
+brew "pnpm"                                     # Fast, disk space efficient package manager
 brew "poetry"                                   # Python dependency management and packaging tool
 brew "prettier"                                 # Opinionated code formatter
 brew "prettierd"                                # Opinionated code formatter (daemon)
