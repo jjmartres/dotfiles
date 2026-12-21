@@ -129,6 +129,7 @@ brew "worktrunk"                                # CLI for git worktree managemen
 brew "yq"                                       # Portable command-line YAML processor
 brew "herdr"                                    # The runtime coding agents
 brew "tuios"                                    # A terminal window manager that knows what your agents are doing
+brew "openjdk@17"                               # Open Java Development Toolkit
 
 ## For Reachy Mini
 brew "gobject-introspection"                    # GObject introspection tools
@@ -226,3 +227,5 @@ cask "lightcraft"                               # Photo library and raw developm
 cask "vectorcraft"                              # Vector illustration
 cask "android-platform-tools"                   # Android Platform Tools
 cask "claude-code@latest"                       # Claude Code
+cask "android-commandlinetools"                 # Android emulator
+cask "craft-anything"                           # Retro engineering tools
