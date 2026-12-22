@@ -18,7 +18,7 @@ tap "wxtsky/tap", trusted: true                                                 
 tap "kosmorro/tap", trusted: true                                                                # Formulae for Homebrew (Kosmorro)
 tap "ARahim3/mlx-dspark", "https://github.com/ARahim3/mlx-dspark", trusted: true                 # Tap for MLX DSpark
 tap "funstuie-bit/jukeboxcli", "https://github.com/funstuie-bit/JukeboxCli.git", trusted: true if OS.mac? # Tap for Jukebox CLI
-tap "jjmartres/tap", trusted: true                                                                  # Personal tap (apollosim)
+tap "jjmartres/tap", trusted: true                                                               # Personal tap (apollosim)
 
 ## Fonts
 cask "font-iosevka-nerd-font"
